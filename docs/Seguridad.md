@@ -69,4 +69,4 @@ El informe presenta además el insight **Percentage of responses with status cod
 
 La consigna queda cubierta en cuanto a la ejecución y documentación de los tres análisis, y la alerta Low de CORP del backend fue atendida y verificada mediante tres tests aprobados y el retest. El baseline de API tuvo cobertura limitada por falta de autenticación. El análisis activo se configuró con JWT y OpenAPI, pero el 99 % de respuestas 4xx —incluidas 163 respuestas 401— impide afirmar que las rutas protegidas se probaron correctamente en su totalidad.
 
-En el frontend quedan pendientes las tres alertas Medium: CSP, protección anti-clickjacking y SRI. Por ello, el trabajo no permite declarar resueltos todos los hallazgos ni afirmar una cobertura autenticada completa de la API.
+En el frontend, las tres alertas Medium (CSP, protección anti-clickjacking y SRI) se corrigieron y el retest del 26/11 ya no las lista. Lo que queda abierto es la cobertura autenticada de la API: el escaneo activo no permite afirmar que cada ruta protegida se ejercitó con éxito.
